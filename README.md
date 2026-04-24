@@ -5,7 +5,7 @@
 Transform Hermes from a capable AI assistant into an *unstoppable* autonomous engineering force. Inspired by `oh-my-zsh` and the best developer tooling, `oh-my-hermes` delivers a carefully curated collection of elite skills, premium profiles, orchestration tools, and memory integrations that make Hermes feel like the world's most talented senior engineer who never sleeps.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/tconley/oh-my-hermes)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/tconn93/oh-my-hermes)
 ![Status](https://img.shields.io/badge/status-in%20development-orange.svg)
 
 ---
@@ -25,13 +25,13 @@ Transform Hermes from a capable AI assistant into an *unstoppable* autonomous en
 ### One-command installer (recommended)
 
 ```bash
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/tconley/oh-my-hermes/main/install.sh)"
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/tconn93/oh-my-hermes/main/install.sh)"
 ```
 
 ### Manual install
 
 ```bash
-git clone https://github.com/tconley/oh-my-hermes.git ~/.oh-my-hermes
+git clone https://github.com/tconn93/oh-my-hermes.git ~/.oh-my-hermes
 cd ~/.oh-my-hermes
 ./install.sh
 ```
