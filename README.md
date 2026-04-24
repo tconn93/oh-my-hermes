@@ -1,0 +1,1 @@
+# oh-my-hermes\n\n> Making Hermes Agent ridiculously powerful.\n\nInspired by oh-my-zsh and oh-my-claudecode. A curated collection of elite skills, profiles, MCP servers, and extensions for Hermes.\n\n## Status: Planning Phase
